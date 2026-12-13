@@ -68,6 +68,46 @@
     <category term="社群公告"/>
   </entry>
   <entry>
+    <title>官網可以加到手機主畫面了</title>
+    <link rel="alternate" type="text/html" href="https://asdtw.org/articles/install-to-home-screen"/>
+    <id>https://asdtw.org/articles/install-to-home-screen</id>
+    <published>2026-12-13T00:00:00+08:00</published>
+    <updated>2026-12-13T00:00:00+08:00</updated>
+    <author><name>福爾摩沙自閉大公社</name></author>
+    <summary type="text">福爾摩沙自閉大公社官網現在可以加到手機主畫面，像 App 一樣全螢幕開啟。內容就是網站本身，網站更新後立即生效，不必另外更新，也不會在你的裝置上快取內容或蒐集資料。</summary>
+    <content type="html" xml:base="https://asdtw.org/articles/install-to-home-screen">&lt;p class="lead"&gt;不必下載 App，把官網加到主畫面，就能一鍵開啟社群的文章、公告與行動紀錄。&lt;/p&gt;
+&lt;p&gt;福爾摩沙自閉大公社的官網現在可以加到手機主畫面。加入後，主畫面會多一個名為「自閉大公社」的圖示，點開就是全螢幕的官網，沒有網址列，用起來和一般 App 差不多。&lt;/p&gt;
+
+        &lt;p&gt;這不是另外開發的 App，也沒有上架 Google Play 或 App Store。主畫面上的圖示開啟的就是官網本身，所以網站一更新，你看到的就是最新內容，&lt;strong&gt;不需要更新 App&lt;/strong&gt;。&lt;/p&gt;
+
+        &lt;h2 id="s1"&gt;怎麼加到主畫面&lt;/h2&gt;
+
+        &lt;p&gt;各瀏覽器的選項名稱略有不同，大致的做法如下：&lt;/p&gt;
+
+        &lt;ul&gt;
+          &lt;li&gt;&lt;strong&gt;Android（Chrome、三星網際網路等）&lt;/strong&gt;：用瀏覽器開啟 &lt;a href="https://asdtw.org/"&gt;官網首頁&lt;/a&gt;，打開瀏覽器的選單，選擇「安裝應用程式」或「加到主畫面」一類的選項。&lt;/li&gt;
+          &lt;li&gt;&lt;strong&gt;iPhone、iPad（Safari）&lt;/strong&gt;：用 Safari 開啟官網首頁，點下方的分享按鈕，選擇「加入主畫面」。&lt;/li&gt;
+        &lt;/ul&gt;
+
+        &lt;p&gt;英文版與日文版也可以分別加入，開啟時會直接進入該語言的首頁。從英文版加入時，圖示名稱是「FAC」。&lt;/p&gt;
+
+        &lt;div class="note"&gt;
+          &lt;p class="note-title"&gt;圖示沒有更新怎麼辦&lt;/p&gt;
+          &lt;p&gt;Android 上的圖示是炭灰底的彩虹馬卡龍標誌。如果你之前加入過、圖示還是舊的，請先把主畫面上的圖示移除，清除瀏覽器的快取後再重新加入一次。iPhone 與 iPad 目前沿用網站原本的珊瑚紅標誌。&lt;/p&gt;
+        &lt;/div&gt;
+
+        &lt;h2 id="s2"&gt;隱私與限制&lt;/h2&gt;
+
+        &lt;ul&gt;
+          &lt;li&gt;主畫面上的官網和在瀏覽器裡瀏覽完全相同，本站不會因此蒐集任何資料。&lt;/li&gt;
+          &lt;li&gt;本站不在你的裝置上快取內容，因此需要連上網路才能開啟，也沒有推播通知。&lt;/li&gt;
+          &lt;li&gt;不想用了，像移除一般 App 一樣把圖示移除即可，不會影響其他資料。&lt;/li&gt;
+        &lt;/ul&gt;
+
+        &lt;p&gt;閱讀設定（字級與配色）同樣可以使用，設定會保存在這台裝置上。社群的日常交流仍在 Discord 進行，加入前請先閱讀 &lt;a href="https://asdtw.org/about"&gt;關於與加入須知&lt;/a&gt;。&lt;/p&gt;</content>
+    <category term="社群公告"/>
+  </entry>
+  <entry>
     <title>「你怎麼還不知道自己喜歡什麼？」</title>
     <link rel="alternate" type="text/html" href="https://asdtw.org/articles/freedom-to-choose-interests"/>
     <id>https://asdtw.org/articles/freedom-to-choose-interests</id>
