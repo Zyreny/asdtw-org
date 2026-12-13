@@ -122,7 +122,7 @@
   </url>
   <url>
     <loc>https://asdtw.org/en/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-Hant-TW" href="https://asdtw.org/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://asdtw.org/en/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://asdtw.org/ja/"/>
@@ -242,7 +242,7 @@
   </url>
   <url>
     <loc>https://asdtw.org/ja/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-Hant-TW" href="https://asdtw.org/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://asdtw.org/en/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://asdtw.org/ja/"/>
@@ -555,6 +555,26 @@
   <url>
     <loc>https://asdtw.org/articles/install-to-home-screen</loc>
     <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hant-TW" href="https://asdtw.org/articles/install-to-home-screen"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://asdtw.org/en/articles/install-to-home-screen"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://asdtw.org/ja/articles/install-to-home-screen"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://asdtw.org/articles/install-to-home-screen"/>
+  </url>
+  <url>
+    <loc>https://asdtw.org/en/articles/install-to-home-screen</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hant-TW" href="https://asdtw.org/articles/install-to-home-screen"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://asdtw.org/en/articles/install-to-home-screen"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://asdtw.org/ja/articles/install-to-home-screen"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://asdtw.org/articles/install-to-home-screen"/>
+  </url>
+  <url>
+    <loc>https://asdtw.org/ja/articles/install-to-home-screen</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hant-TW" href="https://asdtw.org/articles/install-to-home-screen"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://asdtw.org/en/articles/install-to-home-screen"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://asdtw.org/ja/articles/install-to-home-screen"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://asdtw.org/articles/install-to-home-screen"/>
   </url>
   <url>
     <loc>https://asdtw.org/articles/kh-pride-2026-report</loc>
