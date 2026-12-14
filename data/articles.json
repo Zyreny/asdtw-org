@@ -991,6 +991,28 @@
     ],
     "summary": "《NAZA》是《無境之國》導演 Yuval Abraham 與 Rachel Szor 的新作，訪問 24 位匿名的以色列軍方與情報人員，談加薩的平民傷亡如何被事先算進攻擊計畫。這部片 12 月 7 日起由《衛報》在全球免費播放，片長約 78 分鐘。本文整理影片內容、觀看方式與觀看前的提醒。",
     "readingTime": 3,
-    "author": "賴奕帆"
+    "author": "賴奕帆",
+    "translations": {
+      "en": {
+        "title": "We Recommend NAZA: Israeli Military and Intelligence Insiders on Civilian Casualties in Gaza",
+        "summary": "In NAZA, 24 anonymous Israeli military and intelligence insiders discuss how civilian deaths in Gaza are factored into attack plans. How to watch it free.",
+        "tags": [
+          "Palestine",
+          "Human rights",
+          "Documentary"
+        ],
+        "readingTime": 3
+      },
+      "ja": {
+        "title": "おすすめドキュメンタリー『NAZA』：イスラエルの軍・情報機関関係者が語るガザの民間人の死傷",
+        "summary": "『ノー・アザー・ランド』の監督による新作『NAZA』では、匿名のイスラエル軍・情報機関関係者24人が、ガザの民間人の死傷がどう攻撃計画に組み込まれるのかを語ります。ガーディアンが全世界で無料配信中です。内容、視聴方法、見る前の注意点をまとめます。",
+        "tags": [
+          "パレスチナ",
+          "人権",
+          "ドキュメンタリー"
+        ],
+        "readingTime": 4
+      }
+    }
   }
 ]
