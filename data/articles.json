@@ -963,7 +963,29 @@
     ],
     "summary": "我們逐篇看完台聯黨粉專 853 篇與黨主席周倪安 1,060 篇 2026 年的臉書貼文，查核其中可以查證的事實主張，並另外整理她參選澎湖縣長的 180 篇貼文。",
     "readingTime": 30,
-    "author": "賴奕帆"
+    "author": "賴奕帆",
+    "translations": {
+      "en": {
+        "title": "The Taiwan Solidarity Union and Chou Ni-an in 2026: Ai Lian Shuo Episodes 1–3, Complete Edition",
+        "summary": "We read all 853 posts on the TSU Facebook page and 1,060 by party chair Chou Ni-an in 2026, fact-checked verifiable claims, and reviewed her Penghu campaign.",
+        "tags": [
+          "Ai Lian Shuo",
+          "Fact-checking",
+          "Migrant workers"
+        ],
+        "readingTime": 39
+      },
+      "ja": {
+        "title": "台湾団結連盟と周倪安の2026年：愛聯說第1集〜第3集の完全版",
+        "summary": "2026年に台湾団結連盟（台聯）のFacebookページが投稿した853本と、党主席・周倪安が投稿した1,060本を一本ずつすべて読み、そのうち検証可能な事実の主張をファクトチェックした。あわせて、彼女が澎湖県長選に立候補した際の投稿180本を別途整理した。",
+        "tags": [
+          "愛聯說",
+          "ファクトチェック",
+          "移住労働者"
+        ],
+        "readingTime": 37
+      }
+    }
   },
   {
     "slug": "ailianshuo-04-care-workers-rally",
