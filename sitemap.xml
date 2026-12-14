@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://asdtw.org/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-Hant-TW" href="https://asdtw.org/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://asdtw.org/en/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://asdtw.org/ja/"/>
@@ -42,7 +42,7 @@
   </url>
   <url>
     <loc>https://asdtw.org/articles</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <xhtml:link rel="alternate" hreflang="zh-Hant-TW" href="https://asdtw.org/articles"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://asdtw.org/en/articles"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://asdtw.org/ja/articles"/>
@@ -907,6 +907,10 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://asdtw.org/en/articles/sponsor-perks"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://asdtw.org/ja/articles/sponsor-perks"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://asdtw.org/articles/sponsor-perks"/>
+  </url>
+  <url>
+    <loc>https://asdtw.org/articles/tsu-2026-review</loc>
+    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://asdtw.org/articles/unmasking-autism-giveaway-626</loc>
