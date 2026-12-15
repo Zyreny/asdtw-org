@@ -1003,7 +1003,29 @@
     ],
     "summary": "台聯黨與黨主席周倪安在 2026 年 12 月 10 日到 13 日發了 31 篇貼文，幾乎都在講 12 月 20 日要在台北車站集結的印尼家事移工。我們逐篇查證吸毒、示威權、逃逸、懷孕、薪資、就安金、索羅斯與反歧視法等說法，補上圖卡放不下的原文、經過與出處。",
     "readingTime": 17,
-    "author": "賴奕帆"
+    "author": "賴奕帆",
+    "translations": {
+      "en": {
+        "title": "Ai Lian Shuo Episode 4: Care Workers Take to the Streets for Days Off, and the TSU Takes to the Streets to Keep Them from Getting Any",
+        "summary": "The TSU and its chair Chou Ni-an posted 31 times on December 10–13, 2026, mostly about a December 20 rally by Indonesian domestic workers. We checked them all.",
+        "tags": [
+          "Ai Lian Shuo",
+          "Fact-checking",
+          "Migrant workers"
+        ],
+        "readingTime": 24
+      },
+      "ja": {
+        "title": "愛聯說第4集：介護労働者は休みを求めて街頭へ、台聯は休ませるなと街頭へ",
+        "summary": "台聯と党主席・周倪安は2026年12月10日から13日に31本の投稿をし、ほぼすべてが12月20日に台北駅に集まるインドネシア人家事移住労働者についてだった。薬物、デモの権利、失踪、妊娠、賃金、就業安定基金、ソロス、反差別法などの主張を一本ずつ検証し、画像カードに収まらなかった原文、経緯と出典を補った。",
+        "tags": [
+          "愛聯說",
+          "ファクトチェック",
+          "移住労働者"
+        ],
+        "readingTime": 22
+      }
+    }
   },
   {
     "slug": "naza-documentary",
